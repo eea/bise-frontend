@@ -2,7 +2,7 @@
   "name": "bise-frontend",
   "description": "Website frontend for BISE",
   "license": "MIT",
-  "version": "4.10.0",
+  "version": "4.11.0",
   "scripts": {
     "start": "razzle start",
     "postinstall": "make omelette && make patches",
@@ -184,12 +184,15 @@
     "node": "^22"
   },
   "resolutions": {
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
     "@eeacms/volto-block-toc": "10.0.0",
     "@eeacms/volto-datablocks": "10.0.0",
     "@eeacms/volto-embed-static-content": "^1.0.4",
     "@eeacms/volto-slate-dataentity": "^5.0.0",
     "@eeacms/volto-workflow-progress": "^6.0.1",
     "@eeacms/volto-eea-chatbot": "^3.0.1",
+    "@eeacms/volto-eea-website-theme": "5.0.7",
     "@elastic/search-ui": "1.21.2",
     "d3-array": "^2.12.1",
     "d3": "6.7.0",
@@ -208,7 +211,7 @@
     "@eeacms/volto-block-toc": "10.0.0",
     "@eeacms/volto-datablocks": "10.0.0",
     "@eeacms/volto-eea-chatbot": "^3.0.1",
-    "@eeacms/volto-eea-design-system": "1.70.0",
+    "@eeacms/volto-eea-design-system": "1.70.1",
     "@eeacms/volto-eea-kitkat": "35.0.0",
     "@eeacms/volto-eea-map": "7.0.0",
     "@eeacms/volto-eea-website-theme": "5.0.7",

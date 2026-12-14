@@ -2692,9 +2692,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@eeacms/volto-eea-design-system@npm:1.70.0":
-  version: 1.70.0
-  resolution: "@eeacms/volto-eea-design-system@npm:1.70.0"
+"@eeacms/volto-eea-design-system@npm:1.70.1":
+  version: 1.70.1
+  resolution: "@eeacms/volto-eea-design-system@npm:1.70.1"
   dependencies:
     "@eeacms/countup": "*"
     "@eeacms/volto-corsproxy": "*"
@@ -2711,7 +2711,7 @@ __metadata:
     react-dom: ">=18.0.0"
     react-intl: ">=3.0.0"
     semantic-ui-react: ">=2.0.0"
-  checksum: edc448893c4d4c860ce10795e7a0ab2e4f915850f05cc2a7b0cc4fb5e1cb18b841a1cbd70b50c185a9d442745829ec0d713f1288199caf7b382b7e468f247bc9
+  checksum: fb29a3d2d0524f8d9b52e8aaa400127d619df3766bbc1afd24b6cd0dd5d4328ce33159adf07e80c02fd858681cbc1c9e1e74c120f7ce2dcb3500ce21dfd33f58
   languageName: node
   linkType: hard
 
@@ -2804,7 +2804,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eeacms/volto-eea-website-theme@*, @eeacms/volto-eea-website-theme@workspace:src/addons/volto-eea-website-theme":
+"@eeacms/volto-eea-website-theme@npm:5.0.7":
+  version: 5.0.7
+  resolution: "@eeacms/volto-eea-website-theme@npm:5.0.7"
+  dependencies:
+    "@eeacms/volto-anchors": "*"
+    "@eeacms/volto-block-style": "*"
+    "@eeacms/volto-block-toc": "*"
+    "@eeacms/volto-eea-design-system": "*"
+    "@eeacms/volto-group-block": "*"
+    volto-subsites: "*"
+  checksum: 8fe8fa96a12903e07a29743ead4f7df29d2fa765ddf5dc4517774890f8d742d2611644ed633671a75950281ed6e5e840ed89108738efda6415daa0b62315a964
+  languageName: node
+  linkType: hard
+
+"@eeacms/volto-eea-website-theme@workspace:src/addons/volto-eea-website-theme":
   version: 0.0.0-use.local
   resolution: "@eeacms/volto-eea-website-theme@workspace:src/addons/volto-eea-website-theme"
   dependencies:
@@ -2827,20 +2841,6 @@ __metadata:
     volto-subsites: "*"
   languageName: unknown
   linkType: soft
-
-"@eeacms/volto-eea-website-theme@npm:5.0.7":
-  version: 5.0.7
-  resolution: "@eeacms/volto-eea-website-theme@npm:5.0.7"
-  dependencies:
-    "@eeacms/volto-anchors": "*"
-    "@eeacms/volto-block-style": "*"
-    "@eeacms/volto-block-toc": "*"
-    "@eeacms/volto-eea-design-system": "*"
-    "@eeacms/volto-group-block": "*"
-    volto-subsites: "*"
-  checksum: 8fe8fa96a12903e07a29743ead4f7df29d2fa765ddf5dc4517774890f8d742d2611644ed633671a75950281ed6e5e840ed89108738efda6415daa0b62315a964
-  languageName: node
-  linkType: hard
 
 "@eeacms/volto-embed-content@npm:^0.2.2":
   version: 0.2.2
@@ -8488,16 +8488,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react-dom@npm:*":
-  version: 19.2.3
-  resolution: "@types/react-dom@npm:19.2.3"
-  peerDependencies:
-    "@types/react": ^19.2.0
-  checksum: b9c548f7378979cd8384444ae6c96f7a933b98e341c271c33e74231f27bf3082f04ad7c2927f1b1e6d8af35ccf83e549fce4978ebe0a02ded5a8803aa5f80e06
-  languageName: node
-  linkType: hard
-
-"@types/react-dom@npm:^18, @types/react-dom@npm:^18.0.0":
+"@types/react-dom@npm:^18":
   version: 18.3.7
   resolution: "@types/react-dom@npm:18.3.7"
   peerDependencies:
@@ -8565,15 +8556,6 @@ __metadata:
   peerDependencies:
     "@types/react": "*"
   checksum: 13d36396cae4d3c316b03d4a0ba299f0d039c59368ba65e04b0c3dc06fd0a16f59d2c669c3e32d6d525a95423f156b84e550d26bff0bdd8df285f305f8f3a0ed
-  languageName: node
-  linkType: hard
-
-"@types/react@npm:*":
-  version: 19.2.14
-  resolution: "@types/react@npm:19.2.14"
-  dependencies:
-    csstype: ^3.2.2
-  checksum: ddd330292abf2dc2cfa65188e1c5f67cc6e90f8d8ffb088f753a38db9d123f942c23d324a6b7e8027ff04f22b395492150f54b9b520b6cbec1e8841e669f2c19
   languageName: node
   linkType: hard
 
@@ -11797,7 +11779,7 @@ __metadata:
     "@eeacms/volto-block-toc": 10.0.0
     "@eeacms/volto-datablocks": 10.0.0
     "@eeacms/volto-eea-chatbot": ^3.0.1
-    "@eeacms/volto-eea-design-system": 1.70.0
+    "@eeacms/volto-eea-design-system": 1.70.1
     "@eeacms/volto-eea-kitkat": 35.0.0
     "@eeacms/volto-eea-map": 7.0.0
     "@eeacms/volto-eea-website-theme": 5.0.7
