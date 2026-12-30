@@ -215,7 +215,7 @@
     "@eeacms/volto-eea-kitkat": "35.0.0",
     "@eeacms/volto-eea-map": "7.0.0",
     "@eeacms/volto-eea-website-theme": "5.0.7",
-    "@eeacms/volto-embed": "12.0.0",
+    "@eeacms/volto-embed": "12.1.0",
     "@eeacms/volto-embed-content": "^0.2.2",
     "@eeacms/volto-globalsearch": "5.0.0",
     "@eeacms/volto-n2k": "1.3.6",
